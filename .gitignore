@@ -1,0 +1,78 @@
+# =========================
+# Node.js
+# =========================
+
+# Dependencias
+node_modules/
+jspm_packages/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Archivos de entorno
+.env
+.env.*
+!.env.example
+auth_info_baileys/
+
+# Build / dist
+dist/
+build/
+.next/
+out/
+coverage/
+
+# Archivos temporales
+.tmp/
+.temp/
+.cache/
+*.tsbuildinfo
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# =========================
+# Docker
+# =========================
+
+# Archivos generados por Docker
+docker-compose.override.yml
+
+# Volúmenes locales (si los usas)
+docker-data/
+data/
+volumes/
+
+# Archivos temporales
+*.pid
+*.seed
+
+# Archivos de configuración local
+.docker/
+
+# =========================
+# Testing
+# =========================
+
+coverage/
+.nyc_output/
+
+# =========================
+# Otros
+# =========================
+
+*.pem
+*.key
+

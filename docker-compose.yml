@@ -1,0 +1,21 @@
+services:
+  bot-sofia:
+    build: .
+    container_name: bot-sofia
+    env_file:
+      - .env
+    volumes:
+      - .:/app
+      - /app/node_modules
+      - auth_data:/app/auth_info_baileys
+    restart: unless-stopped
+    networks:
+      - agentereservaya_default
+
+volumes:
+  auth_data:
+
+
+networks:
+  agentereservaya_default:
+    external: true
